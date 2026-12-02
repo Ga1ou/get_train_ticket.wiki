@@ -1,4 +1,4 @@
-![get_train_ticket](https://raw.githubusercontent.com/Ga1ou/get_train_ticket/master/docs/hero.svg)
+![get_train_ticket](https://raw.githubusercontent.com/Ga1ou/get_train_ticket/master/docs/banner.svg)
 
 在台鐵網站找你指定路線、最新開賣的那一班車，並開出訂票表單。車站、星期、時間在視窗裡選；預設是週六早上、臺北到中壢的自強(3000)。
 
