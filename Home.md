@@ -1,1 +1,20 @@
-Welcome to the get_train_ticket wiki!
+![get_train_ticket](https://raw.githubusercontent.com/Ga1ou/get_train_ticket/master/docs/hero.svg)
+
+用 Python 和 Selenium 在台鐵網站找「最新開賣的週六早上、臺北到中壢的自強(3000)」，並開出那班車的訂票表單。
+
+> 程式不會辨識驗證碼圖片。頁面要求驗證碼時，由你本人在 Chrome 視窗輸入。
+
+## 你是哪一種人？
+
+| 我想… | 看這一頁 |
+| --- | --- |
+| 直接用，不想裝 Python | [[下載與使用]] |
+| 知道程式做了什麼 | [[運作原理]] |
+| 改完程式，發一個新版 exe | [[發布新版]] |
+| 遇到問題 | [[常見問題]] |
+
+## 一分鐘看懂
+
+![下載與使用](https://raw.githubusercontent.com/Ga1ou/get_train_ticket/master/docs/download.svg)
+
+最新版 exe 在 [Releases](https://github.com/Ga1ou/get_train_ticket/releases/latest)。
